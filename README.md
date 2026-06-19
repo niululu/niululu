@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi, I'm Lu Niu 👋
 
-<!--
-**niululu/niululu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PhD Candidate in Computer Science at the University of Notre Dame
 
-Here are some ideas to get you started:
+## Research Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Computer Vision
+- Perception Systems
+- Physiological Sensing
+- Multi-View Geometry
+- Machine Learning
+
+## Selected Research Areas
+
+### Physiological Sensing
+Research on extracting physiological information from videos and wearable sensors.
+
+Topics:
+- Remote PPG (rPPG)
+- Time-Series Modeling
+- Signal Processing
+- Health Sensing
+
+### Computer Vision & Perception
+Research on robust perception under challenging real-world conditions.
+
+Topics:
+- Video Understanding
+- Motion Analysis
+- Multi-View Geometry
+- Visual Representation Learning
+
+### Machine Learning
+End-to-end machine learning systems including:
+
+- Dataset Development
+- Model Training
+- Evaluation Pipelines
+- Large-Scale Experiments
+
+## Technical Skills
+
+Python • C++ • PyTorch • TensorFlow • OpenCV
+
+## Publications
+
+Google Scholar:
+[Scholar Link]
+
+## Website
+
+https://luniu.vision
+
+## Note
+
+Most active research projects are maintained in private repositories due to publication, collaboration, and data-sharing restrictions.
