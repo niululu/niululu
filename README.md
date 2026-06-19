@@ -44,8 +44,7 @@ Python • C++ • PyTorch • TensorFlow • OpenCV
 
 ## Publications
 
-Google Scholar:
-[Scholar Link]
+Google Scholar: https://scholar.google.com/citations?user=pR1uGncAAAAJ&hl=en
 
 ## Website
 
